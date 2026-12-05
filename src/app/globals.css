@@ -227,9 +227,17 @@ ul, ol { margin: 0; padding: 0; }
     max-height: calc(100dvh - var(--header-h)); overflow-y: auto;
   }
   .js .nav-menu.is-open { display: flex; }
-  .js .nav-links { flex-direction: column; align-items: stretch; }
-  .js .nav-links a { min-height: 48px; font-size: 17px; padding: 0 8px; border-bottom: 1px solid var(--line); border-radius: 0; }
-  .js .nav-cta { margin: 8px 0 0; width: 100%; }
+  .js .nav-links { flex-direction: column; align-items: stretch; gap: 0; }
+  .js .nav-links li + li { border-top: 1px solid var(--line); }
+  .js .nav-links a {
+    display: flex; justify-content: space-between; gap: 12px;
+    min-height: 56px; padding: 0 12px; margin-block: 4px;
+    font-size: 17px; color: var(--text); border-radius: 12px;
+  }
+  .js .nav-links a::after { content: "›"; font-size: 22px; line-height: 1; color: var(--muted); }
+  .js .nav-links a[aria-current="page"] { background: var(--accent-soft); color: var(--accent-ink); text-decoration: none; }
+  .js .nav-links a[aria-current="page"]::after { color: var(--accent-ink); }
+  .js .nav-cta { margin: 12px 0 0; width: 100%; min-height: 52px; }
   html:not(.js) .nav { flex-wrap: wrap; padding-block: 8px; }
   html:not(.js) .nav-menu { flex-wrap: wrap; }
   html:not(.js) .nav-links { flex-wrap: wrap; }

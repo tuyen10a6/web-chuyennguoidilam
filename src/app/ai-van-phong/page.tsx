@@ -20,6 +20,7 @@ export default function AiVanPhongPage() {
       <Hero />
       <Timeline />
       <TaskPrompts />
+      <Offers eyebrow="Học hoặc thuê" title="Chọn cách phù hợp với bạn" items={OFFERS} />
       <ToolsTable
         eyebrow="Công cụ"
         eyebrowIcon="sparkle"
@@ -31,7 +32,6 @@ export default function AiVanPhongPage() {
       />
       <SafetyRules />
       <Roadmap />
-      <Offers eyebrow="Học hoặc thuê" title="Chọn cách phù hợp với bạn" items={OFFERS} />
       <FaqComposer />
       <MoreLinks items={MORE_LINKS} />
       <CtaBand title={CTA.title} text={CTA.text} zaloVariant="btn-light" messengerVariant="btn-outline-light" />

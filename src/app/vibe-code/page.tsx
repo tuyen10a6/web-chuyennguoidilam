@@ -20,6 +20,7 @@ export default function VibeCodePage() {
       <Hero />
       <ThreeSteps />
       <ProductTabs />
+      <Compare />
       <Stepper />
       <LandingPrompt />
       <ToolsTable
@@ -31,7 +32,6 @@ export default function VibeCodePage() {
         rows={TOOLS_ROWS}
         note="Chi phí tham khảo, có thể thay đổi theo thời điểm và nhà cung cấp."
       />
-      <Compare />
       <FaqComposer />
       <MoreLinks items={MORE_LINKS} />
       <CtaBand

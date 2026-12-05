@@ -20,6 +20,7 @@ export default function VideoAiPage() {
       <Hero />
       <VideoTypes />
       <Pipeline />
+      <Offers eyebrow="Học hoặc thuê" title="Chọn cách phù hợp với bạn" items={OFFERS} />
       <StepPrompts />
       <ToolsTable
         eyebrow="Công cụ"
@@ -32,7 +33,6 @@ export default function VideoAiPage() {
         note="Chi phí tham khảo, có thể thay đổi theo thời điểm và gói của từng nhà cung cấp."
       />
       <CopyrightRules />
-      <Offers eyebrow="Học hoặc thuê" title="Chọn cách phù hợp với bạn" items={OFFERS} />
       <FaqAndComposer />
       <MoreLinks items={MORE_LINKS} />
       <CtaBand title={CTA.title} text={CTA.text} zaloVariant="btn-dark" messengerVariant="btn-light" />

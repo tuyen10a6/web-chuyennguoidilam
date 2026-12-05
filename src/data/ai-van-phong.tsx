@@ -148,9 +148,9 @@ export const OFFERS: readonly OfferItem[] = [
   {
     badge: "Nổi bật",
     title: "Khóa thực chiến 4 tuần",
-    oldPrice: "2.900.000đ",
-    price: "1.490.000đ",
-    features: ["Theo lộ trình 4 tuần ở trên", "Bài tập bằng chính việc của bạn", "Hỏi đáp trong nhóm học viên"],
+    oldPrice: "3.990.000đ",
+    price: "1.890.000đ",
+    features: ["Theo lộ trình 4 tuần bên dưới", "Bài tập bằng chính việc của bạn", "Hỏi đáp trong nhóm học viên"],
     ctaLabel: "Đăng ký qua Zalo",
     ctaVariant: "btn-primary",
   },

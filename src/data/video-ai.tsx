@@ -192,8 +192,8 @@ export const OFFERS: readonly OfferItem[] = [
   {
     badge: "Nổi bật",
     title: "Khóa làm video AI 4 tuần",
-    oldPrice: "2.900.000đ",
-    price: "1.490.000đ",
+    oldPrice: "3.990.000đ",
+    price: "1.890.000đ",
     features: ["Đi hết 6 bước, ra video đầu tiên", "Làm bằng chủ đề của chính bạn", "Hỏi đáp trong nhóm học viên"],
     ctaLabel: "Đăng ký qua Zalo",
     ctaVariant: "btn-primary",

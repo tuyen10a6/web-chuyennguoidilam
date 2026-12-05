@@ -45,7 +45,7 @@ export function Hero() {
                 <div className="row-head"><span style={{ color: "var(--accent-ink)" }}>Sau</span><span style={{ color: "var(--accent-ink)" }}>khoảng 2 tiếng</span></div>
                 <div className="bar after"><i></i></div>
               </div>
-              <div className="saved"><Icon name="clock" /><span>Dư ra khoảng 5 tiếng cho việc cần suy nghĩ</span></div>
+              <div className="saved"><Icon name="clock" /><span>Dư ra khoảng 6 tiếng cho việc cần suy nghĩ</span></div>
               <p className="est">Ví dụ ước tính, tùy công việc của mỗi người.</p>
             </div>
           </div>
